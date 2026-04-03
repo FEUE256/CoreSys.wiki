@@ -1,0 +1,1 @@
+FÈUE 2026 Copyright FÈUE License (c)
